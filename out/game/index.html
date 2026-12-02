@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Foxglove Hollow</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #2a3a26; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+  canvas { image-rendering: auto; box-shadow: 0 12px 44px rgba(0,0,0,.55); }
+  #end-day {
+    font-family: Georgia, serif; font-size: 18px; padding: 8px 26px;
+    background: #fbf3dd; color: #2e2418; border: 2px solid #8a5f38;
+    border-radius: 10px; cursor: pointer;
+  }
+  #end-day:hover { background: #e8b53f; }
+</style>
+</head>
+<body>
+<canvas id="garden" width="1280" height="720"></canvas>
+<button id="end-day" type="button">End the day (Space)</button>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
