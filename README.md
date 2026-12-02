@@ -2,9 +2,9 @@
 
 A cozy 2D gardening game for desktop browsers — original art, sounds and names, plain ES modules on a single canvas, no libraries and no network requests. Sow beds across a spring-to-autumn season, water them with a finite can, compost what needs it, and harvest crops that ripen on different schedules for coins that buy more seeds, a sprinkler and compost.
 
-[![make.fun bounty: Make the best gardening game](https://make.fun/badge/competition/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Current rank on make.fun](https://make.fun/badge/rank/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Total reward pool on make.fun](https://make.fun/badge/reward/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Jlele12/gardening-45-lele/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Jlele12/gardening-45-lele/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 ## Play
 
